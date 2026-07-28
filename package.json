@@ -35,7 +35,7 @@
     "crypto-js": "^4.2.0",
     "date-fns": "^4.1.0",
     "eventemitter3": "^5.0.1",
-    "expo": "^52",
+    "expo": "^57",
     "expo-application": "~6.0.2",
     "expo-auth-session": "~6.0.3",
     "expo-blur": "~14.0.3",
